@@ -1,4 +1,6 @@
 Welcome to the basic_sentiment_analysis wiki!
+
+Author: F. Javier Alba
  Basic Sentiment Analysis with Python
 
 01 nov 2012
